@@ -147,7 +147,7 @@ export function Dashboard() {
                   <span className="text-blue-700 font-bold text-xl">DM</span>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900">د. محمد العلي</h3>
+                  <h3 className="font-semibold text-gray-900">عبدالرحمن صقر</h3>
                   <p className="text-sm text-gray-600">{t('yourSupervisor')}</p>
                 </div>
               </div>
@@ -159,7 +159,7 @@ export function Dashboard() {
                 </div>
                 <div>
                   <p className="text-sm text-gray-600">{t('email')}</p>
-                  <p className="font-medium text-gray-900">m.alali@university.edu</p>
+                  <p className="font-medium text-gray-900">sakrabdo314@gmail.com</p>
                 </div>
                 <div>
                   <p className="text-sm text-gray-600">{t('officeHours')}</p>
