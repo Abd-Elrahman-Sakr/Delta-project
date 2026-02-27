@@ -36,8 +36,8 @@ export function TaskManager() {
       titleAr: 'إكمال تصميم بنية النظام',
       description: 'Design the overall system architecture and create diagrams',
       descriptionAr: 'تصميم البنية العامة للنظام وإنشاء المخططات',
-      assignedTo: 'Ahmed Ibrahim',
-      assignedToAr: 'أحمد إبراهيم',
+      assignedTo: 'Abdelrahman Sakr',
+      assignedToAr: 'عبدالرحمن صقر',
       dueDate: 'March 5, 2026',
       priority: 'high',
       status: 'inProgress',
@@ -75,8 +75,8 @@ export function TaskManager() {
       titleAr: 'فصل المراجعة الأدبية',
       description: 'Complete the literature review chapter with citations',
       descriptionAr: 'إكمال فصل المراجعة الأدبية مع الاستشهادات',
-      assignedTo: 'Ahmed Ibrahim',
-      assignedToAr: 'أحمد إبراهيم',
+      assignedTo: 'Abdelrahman Sakr',
+      assignedToAr: 'عبدالرحمن صقر',
       dueDate: 'March 12, 2026',
       priority: 'medium',
       status: 'inProgress',
@@ -177,8 +177,8 @@ export function TaskManager() {
                       <SelectValue placeholder="Select member" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="ahmed">Ahmed Ibrahim</SelectItem>
-                      <SelectItem value="sara">Sara Mohammed</SelectItem>
+                      <SelectItem value="abdo">Abdelrahman Sakr</SelectItem>
+                      <SelectItem value="sara">Abdo Emad </SelectItem>
                       <SelectItem value="fatima">Fatima Ali</SelectItem>
                     </SelectContent>
                   </Select>
